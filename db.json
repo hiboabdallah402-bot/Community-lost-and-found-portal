@@ -1,0 +1,193 @@
+{
+  "items": [
+    {
+      "itemName": "Phone",
+      "category": "Electronics",
+      "location": "Library Entrance",
+      "status": "Found",
+      "contact": "0701234544",
+      "date": "2026-02-02",
+      "id": "1"
+    },
+    {
+      "itemName": "National ID",
+      "category": "Documents",
+      "location": "Bus Station",
+      "status": "Lost",
+      "contact": "0712345678",
+      "date": "2026-02-01",
+      "id": "2"
+    },
+    {
+      "itemName": "Wallet",
+      "category": "Personal Items",
+      "location": "Shopping Mall",
+      "status": "Found",
+      "contact": "0723456789",
+      "date": "2026-02-03",
+      "id": "3"
+    },
+    {
+      "itemName": "Laptop Bag",
+      "category": "Bags",
+      "location": "University Campus",
+      "status": "Lost",
+      "contact": "0734567890",
+      "date": "2026-02-04",
+      "id": "4"
+    },
+    {
+      "itemName": "House Keys",
+      "category": "Keys",
+      "location": "Parking Lot",
+      "status": "Found",
+      "contact": "0745678901",
+      "date": "2026-02-05",
+      "id": "5"
+    },
+    {
+      "itemName": "Wrist Watch",
+      "category": "Accessories",
+      "location": "Gym",
+      "status": "Lost",
+      "contact": "0756789012",
+      "date": "2026-02-06",
+      "id": "6"
+    },
+    {
+      "itemName": "Backpack",
+      "category": "Bags",
+      "location": "Matatu Stage",
+      "status": "Found",
+      "contact": "0767890123",
+      "date": "2026-02-07",
+      "id": "7"
+    },
+    {
+      "itemName": "ATM Card",
+      "category": "Documents",
+      "location": "ATM Booth",
+      "status": "Lost",
+      "contact": "0778901234",
+      "date": "2026-02-08",
+      "id": "8"
+    },
+    {
+      "itemName": "Earphones",
+      "category": "Electronics",
+      "location": "Lecture Hall",
+      "status": "Found",
+      "contact": "0789012345",
+      "date": "2026-02-09",
+      "id": "9"
+    },
+    {
+      "itemName": "Notebook",
+      "category": "Stationery",
+      "location": "Study Room",
+      "status": "Lost",
+      "contact": "0790123456",
+      "date": "2026-02-10",
+      "id": "10"
+    },
+    {
+      "itemName": "Water Bottle",
+      "category": "Personal Items",
+      "location": "Sports Field",
+      "status": "Found",
+      "contact": "0709876543",
+      "date": "2026-02-11",
+      "id": "11"
+    },
+    {
+      "itemName": "Umbrella",
+      "category": "Accessories",
+      "location": "Office Lobby",
+      "status": "Lost",
+      "contact": "0710987654",
+      "date": "2026-02-12",
+      "id": "12"
+    },
+    {
+      "itemName": "Power Bank",
+      "category": "Electronics",
+      "location": "Cafeteria",
+      "status": "Found",
+      "contact": "0721098765",
+      "date": "2026-02-13",
+      "id": "13"
+    },
+    {
+      "itemName": "Student ID",
+      "category": "Documents",
+      "location": "Lecture Block",
+      "status": "Lost",
+      "contact": "0732109876",
+      "date": "2026-02-14",
+      "id": "14"
+    },
+    {
+      "itemName": "Headphones",
+      "category": "Electronics",
+      "location": "Bus",
+      "status": "Found",
+      "contact": "0743210987",
+      "date": "2026-02-15",
+      "id": "15"
+    },
+    {
+      "itemName": "Jacket",
+      "category": "Clothing",
+      "location": "Library Entrance",
+      "status": "Found",
+      "contact": "0754321098",
+      "date": "2026-02-16",
+      "id": "16"
+    },
+    {
+      "itemName": "Hijaab",
+      "category": "Clothing",
+      "location": "Market",
+      "status": "Lost",
+      "contact": "0795011122",
+      "date": "2026-01-04",
+      "id": "17"
+    },
+    {
+      "itemName": "National ID",
+      "category": "Document",
+      "location": "Bus Station",
+      "status": "Found",
+      "contact": "0715698623",
+      "date": "2026-02-09",
+      "id": "18"
+    },
+    {
+      "itemName": "Laptop Hp",
+      "category": "Electronic",
+      "location": "Computer lab",
+      "status": "Lost",
+      "contact": "0123456798",
+      "date": "2026-01-17",
+      "id": "3fd3"
+    },
+    {
+      "id": "1228",
+      "itemName": "Earphones",
+      "category": "Electronic",
+      "location": "Matatu",
+      "status": "Lost",
+      "contact": "0705999000",
+      "date": "2026-12-11"
+    },
+    {
+      "itemName": "Blossoms of savanah",
+      "category": "Book",
+      "location": "school library",
+      "status": "Lost",
+      "contact": "0733341246",
+      "date": "2025-12-16",
+      "id": "1e4f"
+    }
+  ]
+}
